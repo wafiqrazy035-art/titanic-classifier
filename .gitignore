@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Submissions (optional - hapus baris ini kalau mau commit submission.csv)
+# submission.csv
+# submission_v2.csv
+# submission_v3.csv
